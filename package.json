@@ -1,15 +1,15 @@
 {
-  "name": "express-boilerplate",
+  "name": "strestrac-server",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
     "test": "mocha --require test/setup.js",
     "migrate": "postgrator --config postgrator-config.js",
-    "start": "node src/server.js",
+    "start": "node init && node src/server.js",
     "predeploy": "npm audit",
     "deploy": "git push herooku master",
-    "dev": "nodemon src/server.js"
+    "dev": "node init && nodemon src/server.js"
   },
   "keywords": [],
   "author": "",
